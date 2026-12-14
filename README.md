@@ -106,7 +106,7 @@ The book provides the conceptual and implementation foundation for the GPT-2 mod
 * [x] Freeze / unfreeze selected layers
 * [x] Fine-tune the classifier
 * [x] Evaluate accuracy on train / validation / test splits
-* [ ] Report detailed results (precision, recall, F1)
+
 
 ## Phase 5 — GPT-2 Instruction Model
 
@@ -322,13 +322,7 @@ Lower loss does not automatically imply better responses, so quantitative metric
 
 ---
 
-# 📈 Results Summary
 
-| Model                  | Parameters | Task                     | Key Metric       | Result |
-| ---------------------- | ---------: | ------------------------ | ---------------- | -----: |
-| GPT-2 (from scratch)   |        TBD | Language modeling        | Validation loss  |    TBD |
-| GPT-2 Classifier       |        TBD | Text classification      | Test accuracy    |    TBD |
-| GPT-2 Instruction Model|        TBD | Instruction following    | Response quality |    TBD |
 
 Results are accompanied by details about the experimental setup so that comparisons are meaningful.
 
